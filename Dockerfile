@@ -6,3 +6,5 @@
 # from for its artifact layer.
 FROM scratch
 COPY target/keycloak-turnstile-spi*.jar /jars/
+# A numeric non-root user, since scratch has no passwd file.
+USER 65532:65532
